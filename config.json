@@ -1,0 +1,12 @@
+{
+    "channel_id": 0,
+    "groups_to_watch": [],
+    "blocked_users": [],
+    "blocked_groups": [],
+    "filter_links": true,
+    "filter_ads": true,
+    "owner_id": 0,
+    "bot_username": "",
+    "send_to_bot": false
+}
+

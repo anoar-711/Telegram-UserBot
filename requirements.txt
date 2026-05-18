@@ -1,0 +1,4 @@
+telethon==1.36.0
+cryptg>=0.3.0
+flask>=2.3.0
+
